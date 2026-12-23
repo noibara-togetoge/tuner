@@ -1,0 +1,18 @@
+{
+  "name": "ATELIER TUNER — 高精度3D楽器チューナー",
+  "short_name": "AtelierTuner",
+  "description": "ギター・ベース・ウクレレ対応のサブセント高精度3Dチューナー",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080b11",
+  "theme_color": "#080b11",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
